@@ -1,0 +1,13 @@
+{
+  "name": "pininterest-inspired-platform",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "node scripts/start-dev.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
